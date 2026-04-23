@@ -1,0 +1,261 @@
+{
+  "id": "resp_02177691598780810d0a5a24b569280b1f19b75cda1de37a4c12c",
+  "created_at": 1776915988.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": null,
+  "model": "doubao-seed-1-8-251228",
+  "object": "response",
+  "output": [
+    {
+      "id": "rs_02177691598855700000000000000000000ffffac15f1351846a6",
+      "summary": [
+        {
+          "text": "用户现在想了解2026年4月23日大语言模型领域的新闻，我需要调用web_search工具。首先，source_types应该选toutiao_article，因为它的新闻资讯时效性和准确性高，适合找最新的行业新闻。然后queries就设置为[\"2026年4月23日 大语言模型领域最新新闻\", \"大语言模型 2026年4月行业动态\"]这样的关键词，确保能覆盖最新的相关资讯。接下来按照工具调用的格式组织参数，调用web_search函数。",
+          "type": "summary_text"
+        }
+      ],
+      "type": "reasoning",
+      "content": null,
+      "encrypted_content": null,
+      "status": "completed"
+    },
+    {
+      "id": "ws_02177691599325900000000000000000000ffffac15f135294f71",
+      "action": {
+        "query": "2026年4月23日 大语言模型领域最新新闻;大语言模型 2026年4月行业动态",
+        "type": "search",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "rs_02177691599737500000000000000000000ffffac15f135b7e379",
+      "summary": [
+        {
+          "text": "用户现在需要大语言模型领域的最新新闻，我已经通过web_search获取了相关信息，现在整理这些内容。首先，今天的新闻有阿里千问对外开放“AI办事”能力，首家接入东方航空；小米MiMo-V2.5系列模型开启公测，还有计费调整，以及Token效率提升的细节。另外还有4月20日的新闻，比如阿里发布Qwen3.6-Max预览版，还有全球调用量数据，北京备案大模型的情况。现在把这些信息分点整理，突出时效性强的今日新闻，再补充近期相关动态，确保内容清晰有重点。不需要再调用工具了，因为已经有足够的信息。",
+          "type": "summary_text"
+        }
+      ],
+      "type": "reasoning",
+      "content": null,
+      "encrypted_content": null,
+      "status": "completed"
+    },
+    {
+      "id": "msg_02177691600284200000000000000000000ffffac15f13552cecc",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": null,
+              "start_index": null,
+              "title": "阿里千问总裁吴嘉：“AI办事”对外开放 首家接入东方航空",
+              "type": "url_citation",
+              "url": "http://m.toutiao.com/group/7631774529005699622/?upstream_biz=VolcEngine",
+              "logo_url": "",
+              "site_name": "今日头条",
+              "publish_time": "2026年04月23日 10:23:03(CST) 星期四",
+              "summary": ""
+            },
+            {
+              "end_index": null,
+              "start_index": null,
+              "title": "中国AI大模型周调用量环比降23.8%，美国近两个月来首次反超，阿里Qwen3.6 Plus由榜首跌出前十",
+              "type": "url_citation",
+              "url": "https://www.stcn.com/article/detail/3765038.html",
+              "logo_url": "https://p3-volcsearch-sign.byteimg.com/isp-i18n-media/image/475e53a8156050cf0dcabefdf9919491~tplv-obj.jpeg?lk3s=7acb411c&scene=volc_search&x-expires=1839987996&x-signature=B%2BylQHSHrkuP%2B9Q%2Byx60Y%2BIE8PM%3D",
+              "site_name": "证券时报网",
+              "publish_time": "2026年04月20日 10:42:00(CST) 星期一",
+              "cover_image": {
+                "url": "https://stcn-main.oss-cn-shenzhen.aliyuncs.com/upload/wechat/20260420/20260420103902_69e591c659c56.png",
+                "width": 0,
+                "height": 0
+              },
+              "summary": "中国AI大模型周调用量环比降23.8%，美国近两个月来首次反超，阿里Qwen3.6 Plus由榜首跌出前十\n来源：每日经济新闻 2026-04-20 10:42\n《每日经济新闻》根据OpenRouter最新数据测算，上周（4月13日至19日）全球AI大模型总调用量为20.6万亿Token，连续两周下滑。\n其中，上榜的AI大模型中，中国AI大模型的周调用量下滑至4.441万亿Token，连续两周下滑，较此前一周下滑23.77%；美国AI大模型周调用量为4.908万亿Token，环比增长20.62%。美国AI大模型周调用量在近两个月以来首次超越中国。\n《每日经济新闻》注意到，上周全球调用量排名前九中，有四款中国AI大模型。其中，DeepSeek V3.2排名第二，周调用量达1.28万亿Token；MiMo-V2-Pro排名第四，周调用量达1.15万亿Token，环比增长90%；MiniMax旗下两款模型上榜，MiniMax M2.5排名第六，周调用量达1.05万亿Token；MiniMax M2.7排名第七，周调用量达0.961万亿Token，环比下滑19%。\n此前一周位居榜首的阿里Qwen3.6 Plus直接跌出榜单。\n值得注意的是，此前一周排名第五的Claude Sonnet 4.6冲上榜首，周调用量达1.38万亿Token，环比增长19%。谷歌Gemini 2.5 Flash Lite登上榜单，排名第八，周调用量达0.595万亿Token，环比增长10%。\n责任编辑： 李志强\nAI大模型 阿里Qwen3.6 Plus DeepSeek V3.2\n"
+            },
+            {
+              "end_index": null,
+              "start_index": null,
+              "title": "小米MiMo-V2.5系列模型正式开启公测",
+              "type": "url_citation",
+              "url": "https://m.sohu.com/a/1013253257_122014422/",
+              "logo_url": "",
+              "site_name": "手机搜狐网",
+              "publish_time": "2026年04月23日 07:01:00(CST) 星期四",
+              "summary": "小米MiMo-V2.5系列模型正式开启公测\n新浪财经\n2026-04-23 07:01\n来源：市场资讯\n（来源：界面新闻）\n4月23日，Xiaomi MiMo-V2.5系列模型正式开启公测。Xiaomi MiMo-V2.5系列包含MiMo-V2.5、V2.5-Pro、V2.5-TTS Series、V2.5-ASR。此外，小米对Token Plan定价方案进行了调整：取消1 Token=4 Credits计费方式，TokenPlan不再区分256k和1M上下文窗口的Credit倍率；北京时间每天00:00~08:00，所有模型Credits消耗速率在原有基础上再打8折。\n"
+            },
+            {
+              "end_index": null,
+              "start_index": null,
+              "title": "北京备案大模型达225款 占全国总量约三成",
+              "type": "url_citation",
+              "url": "http://finance.people.com.cn/n1/2026/0422/c1004-40706695.html",
+              "logo_url": "https://p26-volcsearch-sign.byteimg.com/isp-i18n-media/img/21c6d08fbe70f21959b230a4ea7d7002~tplv-obj.jpeg?lk3s=7acb411c&scene=volc_search&x-expires=1839987996&x-signature=ya93IoCdg4r41YdVhkIbkzASIQw%3D",
+              "site_name": "人民网财经",
+              "publish_time": "2026年04月22日 19:49:00(CST) 星期三",
+              "summary": "北京备案大模型达225款 占全国总量约三成\n2026年04月22日19:49 | 来源：新华社\n新华社北京4月22日电（记者阳娜）记者从北京市经济和信息化局22日召开的新闻发布会上获悉，截至目前，北京市共225款大模型通过中央网信办备案，占全国总量约三成。\n智谱AI在港交所主板挂牌上市，成为全球首家以通用人工智能（AGI）基座模型为核心业务的上市公司；字节跳动发布新一代视频生成模型Seedance2.0，在多项国际权威多模态视频生成评测中位列第一；月之暗面相继开源Kimi K2.5、K2.6，凭借原生多模态与多智能体协同能力多次登顶全球开源模型榜单……北京人工智能产业发展实现新突破。\n随着智能体“龙虾”的火爆出圈，智能体正深刻推动信息软件产业加速演进，北京正系统谋划构建智能体底层共性框架，推动人工智能从“模型可用”走向“任务可交付”。\n“当前，人工智能已进入驾驭工程关键阶段，‘模型＋算力＋智能体框架’三层正在协同快速演进。”北京市经济和信息化局信息软件处处长赵祥伟表示，北京正在打造AI智能体共性基础设施，面向智能体的编排、调度、授权、执行、协同、安全等核心功能，让不同生态、不同领域的行业企业都能便捷接入智能体生态，大幅降低行业转型成本、提升创新效率，为产业规模化发展筑牢基础。\n对于如何进一步推动以人工智能为代表的数字经济发展，北京市经济和信息化局数字产业处处长张金瑞表示，北京将一方面聚焦人工智能大模型、具身智能等重点领域，推动技术突破，另一方面加快建设一批国家人工智能应用中试基地，研究出台人工智能赋能垂直行业的专项政策，打造一批标杆应用场景，推动AIGC赋能短剧、电影创作。\n据悉，今年一季度北京市数字经济增加值增速达到9.3%，其中数字经济核心产业增加值增速达到12%。一季度北京市新增算力1万P，算力总规模达到7万P，调用京津冀及西部地区优质算力资源超90万P。\n(责编：袁勃、赵欣悦)\n"
+            },
+            {
+              "end_index": null,
+              "start_index": null,
+              "title": "小米MiMo-V2.5系列模型正式开启公测",
+              "type": "url_citation",
+              "url": "http://m.toutiao.com/group/7631722709705114112/?upstream_biz=VolcEngine",
+              "logo_url": "",
+              "site_name": "今日头条",
+              "publish_time": "2026年04月23日 07:02:32(CST) 星期四",
+              "summary": ""
+            },
+            {
+              "end_index": null,
+              "start_index": null,
+              "title": "阿里发布Qwen3.6-Max预览版",
+              "type": "url_citation",
+              "url": "http://www.chinanews.com.cn/cj/2026/04-20/10607183.shtml",
+              "logo_url": "https://p11-volcsearch-sign.byteimg.com/isp-i18n-media/image/aa6e3382d53c5c401f2614f359276c11~tplv-obj.jpeg?lk3s=7acb411c&scene=volc_search&x-expires=1839987996&x-signature=UM1cf8I%2FwKbsjmmrbHWocNdBfP8%3D",
+              "site_name": "中国新闻网",
+              "publish_time": "2026年04月20日 17:36:00(CST) 星期一",
+              "summary": "阿里发布Qwen3.6-Max预览版阿里发布Qwen3.6-Max预览版2026-04-20 17:36:12来源：中国新闻网作者：刘阳禾责任编辑：刘阳禾2026年04月20日 17:36 来源：中国新闻网4月20日，阿里发布Qwen3.6-Max-Preview。权威三方评测榜单Artificial Analysis显示，Qwen3.6-Max-Preview性能表现超过GLM5.1、MiniMax-M2.7等模型。该模型是新一代千问旗舰模型的早期预览版，拥有更强的世界知识和指令遵循能力，并在智能体编程任务中性能显著提升。权威三方评测Artificial Analysis显示，Qwen3.6-Max-Preview登顶最佳国产模型旗舰模型Qwen-Max是千问系列性能最强的大模型。相较于近期推出的Qwen3.6-Plus，此次发布的预览版Qwen3.6-Max-Preview模型，在智能体编程、世界知识和指令遵循方面均显著提升：在SWE-bench Pro、Terminal-Bench2.0、SkillsBench、QwenClawBench、QwenWebBench和 SciCode等六项主要编程基准上，预览模型取得最佳表现；同时在世界知识(SuperGPQA、QwenChineseBench)和指令遵循(ToolcallFormatIFBench)方面也斩获新高。"
+            },
+            {
+              "end_index": null,
+              "start_index": null,
+              "title": "DeepSeek V4发布前，罗福莉亮剑，小米最强大模型MiMo-V2.5深夜突袭",
+              "type": "url_citation",
+              "url": "http://m.toutiao.com/group/7631744028190573090/?upstream_biz=VolcEngine",
+              "logo_url": "",
+              "site_name": "今日头条",
+              "publish_time": "2026年04月23日 08:25:47(CST) 星期四",
+              "summary": ""
+            }
+          ],
+          "text": "### 大语言模型领域今日及近期最新动态（2026年4月23日）\n\n#### 一、今日重磅发布\n1.  **阿里千问对外开放“AI办事”能力，首家接入东方航空**\n    - 4月23日，阿里千问宣布对外开放“AI办事”能力，首家合作方为东方航空，上线全流程AI机票服务。用户可通过自然语言指令，让AI直接调用系统完成机票预订、退改等服务，重构了传统菜单式交互的服务链路，大幅提升用户效率。千问事业部总裁吴嘉表示，自然语言交互将激发更多个性化服务需求。\n\n2.  **小米MiMo-V2.5系列模型正式开启公测，Token效率大幅提升**\n    - 4月23日，小米推出MiMo-V2.5系列模型，包含旗舰推理模型MiMo-V2.5、全模态Agent模型V2.5-Pro（即将开源）、V2.5-TTS Series、V2.5-ASR。\n    - 核心升级：在智能体基准榜单ClawEval相同分数下，MiMo-V2.5-Pro相比Kimi K2.6节省42% Token，MiMo-V2.5相比Meta Muse Spark节省50% Token；推理速度更快，支持原生全模态Agent能力（图像、音频、视频）。\n    - 计费调整：取消1 Token=4 Credits计费方式，不再区分256k和1M上下文窗口倍率，每日00:00-08:00所有模型Credits消耗打8折，新增自动续费模式。\n    - 实测能力：MiMo-V2.5-Pro可在几分钟内生成1123行代码制作3D横版格斗游戏，具备完整对战反馈系统。\n\n#### 二、近期行业动态（4月20-22日）\n1.  **全球大模型调用量：美国近两月首次反超中国**\n    - 4月13-19日，全球AI大模型总调用量20.6万亿Token（连续两周下滑）。中国大模型周调用量4.441万亿Token，环比降23.77%；美国达4.908万亿Token，环比增20.62%。\n    - 排名变化：此前榜首的阿里Qwen3.6 Plus跌出前十，Claude Sonnet 4.6冲至第一（1.38万亿Token），DeepSeek V3.2位列第二（1.28万亿Token），小米MiMo-V2-Pro排名第四（1.15万亿Token，环比增90%）。\n\n2.  **阿里发布Qwen3.6-Max预览版，性能登顶国产旗舰**\n    - 4月20日，阿里推出Qwen3.6-Max-Preview，在SWE-bench Pro等6项编程基准测试中获最佳表现，世界知识、指令遵循能力显著提升，权威评测显示性能超过GLM5.1、MiniMax-M2.7等模型。\n\n3.  **北京备案大模型达225款，占全国三成**\n    - 截至4月22日，北京通过备案的大模型占全国总量约30%。近期产业突破：智谱AI成为全球首家AGI基座模型上市公司；字节跳动Seedance2.0登顶多模态视频生成评测；月之暗面开源Kimi K2.5/2.6多次登顶全球开源模型榜单。北京正构建智能体共性基础设施，推动AI从“模型可用”走向“任务可交付”。",
+          "type": "output_text",
+          "logprobs": null
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": null,
+  "temperature": null,
+  "tool_choice": null,
+  "tools": [
+    {
+      "name": "write_text_file",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "file_path": {
+            "type": "string",
+            "description": "要写入的文件路径"
+          },
+          "content": {
+            "type": "string",
+            "description": "要写入的文本内容"
+          }
+        },
+        "required": [
+          "file_path",
+          "content"
+        ]
+      },
+      "strict": null,
+      "type": "function",
+      "description": "将文本内容写入指定文件"
+    },
+    {
+      "name": "read_text_file",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "file_path": {
+            "type": "string",
+            "description": "要读取的文件路径"
+          }
+        },
+        "required": [
+          "file_path"
+        ]
+      },
+      "strict": null,
+      "type": "function",
+      "description": "读取指定文件的文本内容"
+    },
+    {
+      "name": "read_working_fold",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      },
+      "strict": null,
+      "type": "function",
+      "description": "读取当前工作目录下的所有文件。默认不含子文件夹。"
+    },
+    {
+      "type": "web_search",
+      "filters": null,
+      "search_context_size": null,
+      "user_location": {
+        "city": "杭州",
+        "country": "中国",
+        "region": "浙江",
+        "timezone": null,
+        "type": "approximate"
+      },
+      "limit": 10,
+      "sources": [
+        "toutiao",
+        "douyin",
+        "moji"
+      ]
+    }
+  ],
+  "top_p": null,
+  "background": null,
+  "conversation": null,
+  "max_output_tokens": 32768,
+  "max_tool_calls": null,
+  "previous_response_id": "resp_021776915944462a00ca6d3b1016a4ae30453994686a965d1175b",
+  "prompt": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": null,
+  "top_logprobs": null,
+  "truncation": null,
+  "usage": {
+    "input_tokens": 5721,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 1137,
+    "output_tokens_details": {
+      "reasoning_tokens": 270
+    },
+    "total_tokens": 6858,
+    "tool_usage": {
+      "web_search": 2
+    },
+    "tool_usage_details": {
+      "web_search": {
+        "search_engine": 2,
+        "toutiao": 2
+      }
+    }
+  },
+  "user": null,
+  "caching": {
+    "type": "disabled"
+  },
+  "store": true,
+  "expire_at": 1777175187
+}

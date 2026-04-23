@@ -305,6 +305,7 @@ if output_item.type == "function_call":
 }
 ```
 
+(更详细的工具调用以及响应可查看[询问大模型领域新闻.json](docs/response_002_20260423_114707.json))
 **结构说明：**
 - `output[]` - 有序的输出数组，可包含多种类型（`reasoning`、`message`、`function_call`）
 - `content[]` - 消息内容数组，每个元素有 `type` 和 `text`
